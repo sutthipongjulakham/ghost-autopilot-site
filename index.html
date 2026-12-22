@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ghost-autopilot</title><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></header>
+<h1>ghost-autopilot</h1>
+<p><b>ghost-autopilot</b> is a private, single-user production tool for the YouTube channel
+<b>เรื่องผีฟังก่อนนอน</b> (Thai bedtime ghost stories). It runs only on the channel owner's own computer.
+It is not a public service: there are no other users, no sign-up and nothing is sold.</p>
+<h2>What it does</h2>
+<ol>
+<li>Suggests story titles, using public statistics of Thai ghost-story channels (YouTube Data API: <code>search.list</code>, <code>channels.list</code>, <code>playlistItems.list</code>, <code>videos.list</code>).</li>
+<li>The channel owner picks a title. The tool writes the story, records narration on the owner's computer, adds subtitles and renders a still-image video.</li>
+<li>It uploads the finished video to the owner's own channel, scheduled for the owner's chosen time, with title, description, tags, thumbnail and Thai captions
+(<code>videos.insert</code>, <code>thumbnails.set</code>, <code>captions.insert</code>).</li>
+</ol>
+<p>This tool uses <b>YouTube API Services</b>. By using it you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See our <a href="privacy.html">Privacy Policy</a>,
+which refers to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<footer>ghost-autopilot · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: sutthipong.julakham@gmail.com</footer>
+</body></html>
